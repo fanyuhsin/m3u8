@@ -1,0 +1,11 @@
+#!name=秒解析（固定版）
+#!desc=秒解析会员解锁（固定版：脚本本体为 2026-12-02 快照，自行托管，作者后续改动不影响）
+#!author=chxm1023
+#!homepage=https://github.com/chxm1023/Rewrite
+#!date=2026-12-02
+
+[Script]
+http-response ^https?:\/\/tcb-api\.tencentcloudapi\.com\/web script-path=https://raw.githubusercontent.com/fanyuhsin/m3u8/main/miaojiexi-20261202.js, requires-body=true, tag=秒解析
+
+[MITM]
+hostname = tcb-api.tencentcloudapi.com
